@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zapatillera — Tienda de zapatos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Zapatillera</h1>
+      <nav class="main-nav">
+        <a href="#nuevos">Nuevos</a>
+        <a href="#hombre">Hombre</a>
+        <a href="#mujer">Mujer</a>
+        <a href="#ofertas">Ofertas</a>
+      </nav>
+      <div class="cart" id="cart">
+        <button id="cart-btn" aria-label="Ver carrito">🛒 <span id="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Calzado cómodo y con estilo</h2>
+          <p>Descubre nuestra nueva colección de zapatillas, botas y mocasines. Envío gratis en compras superiores a 50 €.</p>
+          <a class="btn primary" href="#catalogo">Comprar ahora</a>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero_shoes.jpg" alt="Colección de zapatillas" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="container">
+      <h2>Catálogo destacado</h2>
+      <div class="grid">
+        <!-- Producto 1 -->
+        <article class="card" data-id="p001" data-name="Zapatillas Runner" data-price="69.99">
+          <img src="images/product_shoe_1.jpg" alt="Zapatillas Runner" loading="lazy">
+          <div class="card-body">
+            <h3>Zapatillas Runner</h3>
+            <p class="price">69,99 €</p>
+            <p class="tag">Deportivo · Hombre · Tallas 38-46</p>
+            <div class="card-actions">
+              <button class="btn" onclick="addToCart(this)">Añadir al carrito</button>
+              <a class="btn ghost" href="#">Ver</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 2 -->
+        <article class="card" data-id="p002" data-name="Mocasín Classic" data-price="89.50">
+          <img src="images/product_shoe_2.jpg" alt="Mocasín Classic" loading="lazy">
+          <div class="card-body">
+            <h3>Mocasín Classic</h3>
+            <p class="price">89,50 €</p>
+            <p class="tag">Casual · Unisex · Tallas 36-44</p>
+            <div class="card-actions">
+              <button class="btn" onclick="addToCart(this)">Añadir al carrito</button>
+              <a class="btn ghost" href="#">Ver</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Producto 3 -->
+        <article class="card" data-id="p003" data-name="Botas Trail" data-price="119.00">
+          <img src="images/product_shoe_3.jpg" alt="Botas Trail" loading="lazy">
+          <div class="card-body">
+            <h3>Botas Trail</h3>
+            <p class="price">119,00 €</p>
+            <p class="tag">Outdoor · Mujer · Tallas 37-42</p>
+            <div class="card-actions">
+              <button class="btn" onclick="addToCart(this)">Añadir al carrito</button>
+              <a class="btn ghost" href="#">Ver</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="info container">
+      <h2>¿Por qué elegirnos?</h2>
+      <ul class="features">
+        <li>Envíos rápidos y gratuitos a partir de 50 €</li>
+        <li>30 días de devolución</li>
+        <li>Pago seguro y atención al cliente 24/7</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Zapatillera — Todos los derechos reservados</p>
+      <nav class="footer-nav">
+        <a href="#">Política de privacidad</a>
+        <a href="#">Envíos y devoluciones</a>
+        <a href="#">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
